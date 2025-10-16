@@ -1,0 +1,7 @@
+PHP
+Alapinformációk
+Alkotó	Rasmus Lerdorf
+Kiadás éve	1995
+Hivatalos oldal	https://www.php.net
+A PHP egy szkriptnyelv, amelyet elsősorban webfejlesztéshez használnak.
+A megoldást elkészítette: [IDE HELYEZZE EL A SAJÁT NEVÉT]

@@ -1,0 +1,16 @@
+/********************************/
+/* Ne szerkessze innen a CSS-t! */
+#test-results {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+#test-results th,
+#test-results td {
+  border: 1px solid #ccc;
+  padding: 6px;
+  text-align: left;
+}
+/* Ne szerkessze idáig a CSS-t! */
